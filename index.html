@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>YS · 代码工坊</title>
+<meta name="description" content="叶书阳的个人作品集：前端与小程序项目手记、后端接口练习、代码片段分享。" />
+<meta name="theme-color" content="#0E1512" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="YS · 代码工坊" />
+<meta property="og:description" content="叶书阳的个人作品集：前后端与小程序开发手记、代码片段与项目复盘。" />
+<meta property="og:image" content="avatar.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="YS · 代码工坊" />
+<meta name="twitter:description" content="专注前后端与小程序开发，坚持写项目练手，乐于分享代码。" />
+<meta name="twitter:image" content="avatar.png" />
+<meta name="author" content="叶书阳" />
+<link rel="icon" href="avatar.png" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#top"><img src="avatar.png" alt="叶书阳头像" /><span class="brand-name">叶书阳</span><span class="brand-tag">CODE WORKSHOP</span></a>
+  <nav id="nav">
+    <a href="#work">项目</a>
+    <a href="#stack">技术栈</a>
+    <a href="#snippets">代码片段</a>
+    <a href="#road">学习路线</a>
+    <a href="#contact">联系</a>
+  </nav>
+  <button class="theme-toggle" id="themeBtn" aria-label="切换明暗主题" title="切换明暗主题"><span id="themeIcon">◐</span></button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow"><span class="dot"></span>江西科技学院 · 软件技术 · 25专软件1班</p>
+    <h1>把每一个<span class="hl">练手项目</span>写成能讲清楚的笔记。</h1>
+    <p class="lede">我是叶书阳。专注前后端与小程序开发，坚持写项目练手，乐于分享代码——这里收录我做过的项目、踩过的坑，以及可以直接抄走的代码片段。</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#work">看项目</a>
+      <a class="btn ghost" href="#snippets">直接抄代码</a>
+    </div>
+    <ul class="facts">
+      <li><b id="fProjects">6</b><span>已完成项目</span></li>
+      <li><b id="fSnips">5</b><span>公开代码片段</span></li>
+      <li><b id="fStack">8</b><span>在用技术栈</span></li>
+      <li><b>3</b><span>学期迭代中</span></li>
+    </ul>
+  </section>
+
+  <section id="work" class="sec">
+    <h2 class="sec-title"><span class="idx">01</span> 项目手记<em>PROJECT NOTES</em></h2>
+    <div class="filters" id="filters">
+      <button class="chip active" data-tag="all">全部</button>
+      <button class="chip" data-tag="web">前端</button>
+      <button class="chip" data-tag="mini">小程序</button>
+      <button class="chip" data-tag="api">后端</button>
+    </div>
+    <div class="cards" id="cards"></div>
+    <p class="empty" id="emptyTip" hidden>这个分类还没有项目，换一个标签看看。</p>
+  </section>
+
+  <section id="stack" class="sec">
+    <h2 class="sec-title"><span class="idx">02</span> 技术栈<em>STACK</em></h2>
+    <div class="stack-grid">
+      <article class="st"><h3>前端</h3><ul><li>HTML / CSS / JavaScript</li><li>Vue 3 + Vite</li><li>响应式与移动端适配</li></ul><div class="bar"><span style="width:86%"></span></div></article>
+      <article class="st"><h3>后端</h3><ul><li>Java / Spring Boot</li><li>MySQL 建表与查询</li><li>RESTful 接口设计</li></ul><div class="bar"><span style="width:78%"></span></div></article>
+      <article class="st"><h3>小程序</h3><ul><li>微信小程序原生开发</li><li>云开发数据读写</li><li>组件与分包优化</li></ul><div class="bar"><span style="width:72%"></span></div></article>
+      <article class="st"><h3>工程化</h3><ul><li>Git 版本管理</li><li>GitHub Pages 部署</li><li>接口文档与联调</li></ul><div class="bar"><span style="width:80%"></span></div></article>
+    </div>
+  </section>
+
+  <section id="snippets" class="sec">
+    <h2 class="sec-title"><span class="idx">03</span> 代码片段<em>SNIPPETS</em></h2>
+    <p class="sec-desc">下面这些是项目里反复用到的片段，点右上角可以一键复制。</p>
+    <div class="snip-tabs" id="snipTabs"></div>
+    <div class="snip-wrap">
+      <div class="snip-bar"><span id="snipName">—</span><button id="copyBtn" class="copy">复制</button></div>
+      <pre class="snip-code"><code id="snipCode"></code></pre>
+    </div>
+  </section>
+
+  <section id="road" class="sec">
+    <h2 class="sec-title"><span class="idx">04</span> 学习路线<em>ROADMAP</em></h2>
+    <ol class="timeline">
+      <li><span class="when">大一上</span><div><h4>打地基</h4><p>程序设计基础 + Web 前端基础，把 HTML/CSS/JS 写顺，养成每学一个知识点就写一个小项目的习惯。</p></div></li>
+      <li><span class="when">大一下</span><div><h4>做完整的产品</h4><p>用 Spring Boot 做后端 + Vue 做前端，串起登录、列表、详情、后台管理，第一次把一个"能给人用"的东西交付出去。</p></div></li>
+      <li><span class="when">大二上</span><div><h4>小程序与数据库</h4><p>把业务搬到微信小程序上，补 MySQL 索引、事务与接口鉴权，顺手把项目部署到 GitHub Pages。</p></div></li>
+      <li class="now"><span class="when">大二下 · 现在</span><div><h4>沉淀与分享</h4><p>把踩过的坑写成笔记、把能复用的代码整理成片段发出来，顺便准备实习与秋招。</p></div></li>
+    </ol>
+  </section>
+
+  <section id="contact" class="sec">
+    <h2 class="sec-title"><span class="idx">05</span> 找我<em>CONTACT</em></h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>邮箱</h3>
+        <p>3753318894@qq.com</p>
+        <p class="muted">投递简历、聊项目、提建议，都可以直接发。</p>
+      </div>
+      <div class="contact-card">
+        <h3>GitHub</h3>
+        <p>github.com/lxh113377</p>
+        <p class="muted">代码都在这儿，欢迎 fork 拿去改。</p>
+      </div>
+      <div class="contact-card">
+        <h3>作品集</h3>
+        <p>本页面即作品集</p>
+        <p class="muted">纯静态站点，双击 index.html 也能离线打开。</p>
+      </div>
+    </div>
+    <p class="foot">© 2025 叶书阳 · 本站为课程作业作品 · 学号 202599010061 · 25专软件1班 · 软件技术</p>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
